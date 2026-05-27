@@ -1,0 +1,4 @@
+source,exporter_country,destination_country,destination_region,year,hs_code,hs_description,total_tonnes,total_kt,total_value_usd,market_share_pct
+UN Comtrade,China,Vietnam,Southeast Asia,2023,7208,"Flat-rolled iron or non-alloy steel, hot-rolled",6441444.712,6441.445,3699038627,75.19
+UN Comtrade,Japan,South Korea,East Asia,2023,7208,"Flat-rolled iron or non-alloy steel, hot-rolled",2902889.237,2902.889,1873216558,50.04
+Eurostat COMEXT,Germany,Austria,European Union,2023,7210,"Flat-rolled iron or non-alloy steel, plated or coated",118450.21,118.45,154902000,12.7

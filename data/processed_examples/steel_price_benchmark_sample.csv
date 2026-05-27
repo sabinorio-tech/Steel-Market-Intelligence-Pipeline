@@ -1,0 +1,4 @@
+date,region,product,basis,currency,price_amount_per_metric_tonne,usd_to_eur_rate,price_amount_eur_per_metric_tonne,hsla_premium_eur_per_tonne,estimated_hsla_price_eur_per_metric_tonne,source
+2008-01-01,World Export,HRC,Global average FOB export,USD,592,0.92,544.64,140,684.64,SteelOnTheNet
+2008-01-01,World Export,CRC,Global average FOB export,USD,708,0.92,651.36,140,791.36,SteelOnTheNet
+2024-01-08,United States,HRC,Ex-works benchmark,USD,1138,0.92,1046.96,140,1186.96,SteelBenchmarker

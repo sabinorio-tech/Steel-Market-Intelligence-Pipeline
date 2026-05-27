@@ -1,0 +1,8 @@
+requests
+pandas
+beautifulsoup4
+python-dotenv
+azure-storage-blob
+pdfplumber
+PyMuPDF
+comtradeapicall

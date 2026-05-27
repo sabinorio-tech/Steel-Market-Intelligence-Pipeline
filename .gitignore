@@ -1,0 +1,59 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*
+*credential*
+*secret*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local IDE and agent metadata
+.vscode/
+.idea/
+.agents/
+.codex/
+*.Zone.Identifier
+.DS_Store
+
+# Data and generated artifacts
+data/raw/
+data/external/
+data/pdf/
+data/processed/
+outputs/
+logs/
+cache/
+tmp/
+temp/
+*.log
+*.tmp
+*.parquet
+*.feather
+*.sqlite
+*.db
+
+# Notebooks and notebook checkpoints
+notebooks/
+.ipynb_checkpoints/
+
+# Keep curated public examples
+!data/processed_examples/
+!data/processed_examples/**
+!sample_data/
+!sample_data/**
+!docs/
+!docs/**
+!screenshots/
+!screenshots/**
